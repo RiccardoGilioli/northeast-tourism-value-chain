@@ -1,0 +1,11 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.nb.html
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
