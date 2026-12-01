@@ -4,7 +4,9 @@ How much of local employment depends on tourism, and how is the tourism value ch
 
 Analysis carried out during my internship at **Fondazione Nord Est**, as part of the project *TourTheFuture – Environmental and economic pathways for the future of tourism*.
 
-> 📄 This work contributed to the research report **"Amici o Nemici: le complementarietà tra turismo e manifattura nel Nord-Est"** (Giacomelli, Gilioli, Toschi, Zec — Fondazione Nord Est, 2026), presented on 3 November 2026 at the *Forum dei Territori* promoted by the UniCredit North-East advisory board.
+> 📄 This work contributed to the research report **"Amici o Nemici: le complementarietà tra turismo e manifattura nel Nord-Est"** (Giacomelli, Gilioli, Toschi, Zec — Fondazione Nord Est, 2026), presented on 3 November 2026 at the *Forum dei Territori Nord Est* promoted by the UniCredit North-East advisory board.
+>
+> Press coverage: [UniCredit](https://www.unicreditgroup.eu/it/press-media/news/2026/november/manifattura-e-turismo--un-alleanza-strategica-per-la-competitivi.html) · [Il Giornale d'Italia](https://www.ilgiornaleditalia.it/news/mondo-imprese/834686/unicredit-turismo-al-13-7-dell-occupazione-nel-nord-est-manifattura-del-tempo-libero-da-2-93-miliardi-di-euro.html)
 
 ## What the analysis does
 
