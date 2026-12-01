@@ -20,17 +20,17 @@ Analysis carried out during my internship at **Fondazione Nord Est**, as part of
   - Accommodation and catering account for about 85% of value-chain employment in the median SLL.
   - Trentino-Alto Adige is the most tourism-intensive of the three regions.
 
-<p align="center"><img src="plots/V2 filiera.png" width="600" alt="Incidence of the tourism value chain by SLL"></p>
+<p align="center"><img src="plots/map-tourism-value-chain.png" width="600" alt="Incidence of the tourism value chain by SLL"></p>
 
 ## Repository structure
 
 ```
 ├── code/
-│   ├── NE_pulizia dati.R    # data cleaning: municipalities → SLL, ATECO → 7 value-chain sectors
-│   └── NE_analisi.R         # descriptive statistics, composition, regional comparison, plots
+│   ├── 01_data_cleaning.R    # data cleaning: municipalities → SLL, ATECO → 7 value-chain sectors
+│   └── 02_analysis.R         # descriptive statistics, composition, regional comparison, plots
 ├── data/                    # ISTAT inputs + data/output/NEdati_puliti_7_settori.csv (clean dataset)
 ├── plots/                   # charts
-└── Analisi Turismo e manifattura.Rproj
+└── northeast-tourism-value-chain.Rproj
 ```
 
 ## Data sources
@@ -39,7 +39,7 @@ Analysis carried out during my internship at **Fondazione Nord Est**, as part of
 
 ## Reproducing the analysis
 
-Open the `.Rproj` file in RStudio. Paths use `here()`. Run `code/NE_pulizia dati.R`, then `code/NE_analisi.R`.
+Open the `.Rproj` file in RStudio. Paths use `here()`. Run `code/01_data_cleaning.R`, then `code/02_analysis.R`.
 
 Packages: `here`, `dplyr`, `tidyr`, `stringr`, `readr`, `readxl`, `writexl`, `data.table`, `ggplot2`, `viridis`, `classInt`.
 
