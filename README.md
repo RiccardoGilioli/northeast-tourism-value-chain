@@ -4,6 +4,8 @@ How much of local employment depends on tourism, and how is the tourism value ch
 
 Analysis carried out during my internship at **Fondazione Nord Est**, as part of the project *TourTheFuture – Environmental and economic pathways for the future of tourism*.
 
+> 📄 This work contributed to the research report **"Amici o Nemici: le complementarietà tra turismo e manifattura nel Nord-Est"** (Giacomelli, Gilioli, Toschi, Zec — Fondazione Nord Est, 2026), presented on 3 November 2026 at the *Forum dei Territori* promoted by the UniCredit North-East advisory board.
+
 ## What the analysis does
 
 - **Mapping the value chain.** ATECO 2007 sectors are grouped into the 7 elements of the tourism value chain: accommodation, transport to the destination, catering (food & beverage), ground transport, ground services, cultural and social events, and environmental and cultural heritage.
